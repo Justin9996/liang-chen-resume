@@ -1,9 +1,4 @@
 # 梁陈 · 学习与作品档案
 
-在线简历，单文件静态页：<https://justin9996.github.io/liang-chen-resume/>
+<https://justin9996.github.io/liang-chen-resume/>
 
-- 内容：教育背景、项目经历（附资料依据）、学生工作、荣誉与技能
-- 技术：纯静态 HTML，无脚本、无外部依赖、无构建步骤
-- 打印：浏览器 Ctrl+P 可直接导出 PDF（打印时自动隐藏「原始依据」折叠块）
-
-联系方式可私信。
